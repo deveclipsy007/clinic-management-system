@@ -1,0 +1,28 @@
+{
+  "name": "clinic-management",
+  "version": "1.0.0",
+  "description": "Sistema de Consultas Clínicas - Backend Express + SQLite e Frontend Vanilla",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "nodemon server/app.js",
+    "drizzle:generate": "drizzle-kit generate --config=drizzle.config.js",
+    "drizzle:migrate": "drizzle-kit migrate --config=drizzle.config.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.32.2",
+    "express": "^4.21.2",
+    "pg": "^8.12.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.24.0",
+    "nodemon": "^3.1.4"
+  }
+}
