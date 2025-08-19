@@ -1,5 +1,12 @@
 # Sistema de Gerenciamento de Consultas Clínicas
 
+[![Node.js](https://img.shields.io/badge/Node.js-18%2B-green?style=flat&logo=node.js)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-4.21%2B-blue?style=flat&logo=express)](https://expressjs.com/)
+[![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-0.32%2B-brightgreen?style=flat)](https://orm.drizzle.team/)
+[![SQLite](https://img.shields.io/badge/SQLite-3%2B-orange?style=flat&logo=sqlite)](https://sqlite.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat)](https://opensource.org/licenses/MIT)
+[![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-blue?style=flat&logo=github-actions)](https://github.com/features/actions)
+
 Aplicação web full-stack moderna para gerenciamento de consultas, pacientes e médicos com **ORM Drizzle** integrado e arquitetura pronta para escalar de MVP para enterprise.
 
 ## 🚀 Características Principais
@@ -207,22 +214,54 @@ flowchart LR
 ### Pré-requisitos
 - **Node.js** 18+ (recomendado: 20+)
 - **NPM** 9+
+- **Git** (para clonar o repositório)
 - **SQLite** (incluído com Node.js)
 
-### 🔧 Setup Rápido
+### � Setup Automatizado
 
+**Opção 1: Script de Setup (Recomendado)**
 ```bash
-# 1. Instalar dependências
+# Linux/Mac
+chmod +x setup.sh
+./setup.sh
+
+# Windows PowerShell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+.\setup.ps1
+```
+
+**Opção 2: Setup Manual**
+```bash
+# 1. Clonar o repositório
+git clone https://github.com/SEU_USERNAME/clinic-management-system.git
+cd clinic-management-system
+
+# 2. Instalar dependências
 npm install
 
-# 2. Gerar migrações (primeira vez)
+# 3. Configurar ambiente (opcional)
+cp .env.example .env
+
+# 4. Gerar migrações (primeira vez)
 npm run drizzle:generate
 
-# 3. Iniciar servidor
+# 5. Aplicar migrações
+npm run drizzle:migrate
+
+# 6. Iniciar servidor
 npm start
 
-# 4. Abrir no navegador
+# 7. Abrir no navegador
 # http://localhost:3000
+```
+
+### 🔧 Setup Rápido (Clone Existente)
+
+```bash
+# Se você já tem o projeto clonado
+npm install
+npm run drizzle:migrate
+npm start
 ```
 
 ### 🗂 Estrutura do Projeto
@@ -469,6 +508,28 @@ npm run drizzle:generate
 - ✅ **CRM único**: Cada médico tem CRM exclusivo
 - ✅ **Auto-criação**: Pacientes são criados automaticamente se não existirem
 - ✅ **Soft validation**: Campos opcionais permitem cadastros rápidos
+
+## 🤝 Contribuindo
+
+Contribuições são muito bem-vindas! Este projeto segue as melhores práticas de desenvolvimento colaborativo.
+
+### Como Contribuir
+1. **Fork** o repositório
+2. **Clone** seu fork: `git clone https://github.com/SEU_USERNAME/clinic-management-system.git`
+3. **Crie** uma branch: `git checkout -b feature/nova-funcionalidade`
+4. **Faça** suas mudanças e **teste** localmente
+5. **Commit**: `git commit -m "feat: adicionar nova funcionalidade"`
+6. **Push**: `git push origin feature/nova-funcionalidade`
+7. **Abra** um Pull Request
+
+### Tipos de Contribuição
+- 🐛 **Bug reports** - Encontrou um problema? Reporte!
+- ✨ **Features** - Ideias para melhorar o sistema
+- 📚 **Documentação** - Melhorias na documentação
+- 🧪 **Testes** - Adicionar ou melhorar testes
+- 🎨 **UI/UX** - Melhorias na interface
+
+Leia o [Guia de Contribuição](CONTRIBUTING.md) para detalhes completos.
 
 ## 📄 Licença
 
