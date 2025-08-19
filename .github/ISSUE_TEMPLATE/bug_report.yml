@@ -1,0 +1,76 @@
+name: 🐛 Bug Report
+description: Reportar um bug ou problema
+title: "[BUG] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar um bug! Por favor, preencha as informações abaixo para nos ajudar a resolver o problema.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 📝 Descrição do Bug
+      description: Uma descrição clara e concisa do problema encontrado
+      placeholder: Descreva o que aconteceu...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 🔄 Passos para Reproduzir
+      description: Passos detalhados para reproduzir o problema
+      placeholder: |
+        1. Vá para '...'
+        2. Clique em '...'
+        3. Veja o erro
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: ✅ Comportamento Esperado
+      description: O que deveria acontecer
+      placeholder: Descreva o comportamento esperado...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: ❌ Comportamento Atual
+      description: O que está acontecendo
+      placeholder: Descreva o comportamento atual...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 🖥️ Ambiente
+      description: Informações sobre seu ambiente
+      placeholder: |
+        - OS: [ex. Windows 10, Ubuntu 20.04, macOS 12]
+        - Node.js: [ex. v18.17.0]
+        - NPM: [ex. v9.6.7]
+        - Browser: [ex. Chrome 114, Firefox 115]
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 📋 Logs/Mensagens de Erro
+      description: Cole aqui quaisquer logs ou mensagens de erro relevantes
+      render: shell
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: ℹ️ Informações Adicionais
+      description: Qualquer outra informação que possa ser útil
+      placeholder: Screenshots, configurações especiais, etc.

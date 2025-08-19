@@ -1,0 +1,88 @@
+name: ✨ Feature Request
+description: Sugerir uma nova funcionalidade
+title: "[FEATURE] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por sugerir uma nova funcionalidade! Suas ideias nos ajudam a melhorar o sistema.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 💡 Resumo da Funcionalidade
+      description: Uma descrição clara e concisa da funcionalidade desejada
+      placeholder: Descreva brevemente a funcionalidade...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 🎯 Problema que Resolve
+      description: Qual problema atual esta funcionalidade resolveria?
+      placeholder: Esta funcionalidade resolveria o problema de...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 🛠️ Solução Proposta
+      description: Descrição detalhada de como você imagina que a funcionalidade funcione
+      placeholder: A funcionalidade deveria funcionar assim...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 🔄 Alternativas Consideradas
+      description: Outras soluções que você considerou
+      placeholder: Também pensei em...
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 📊 Prioridade
+      description: Qual a prioridade desta funcionalidade?
+      options:
+        - Baixa - Nice to have
+        - Média - Importante mas não urgente
+        - Alta - Necessária para o funcionamento
+        - Crítica - Bloqueante para uso
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: ⚙️ Complexidade Estimada
+      description: Qual você acredita que seja a complexidade de implementação?
+      options:
+        - Baixa - Mudança simples
+        - Média - Algumas alterações necessárias
+        - Alta - Mudanças significativas
+        - Muito Alta - Refatoração importante
+
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: 🎯 Áreas Afetadas
+      description: Quais áreas do sistema seriam afetadas?
+      options:
+        - label: Frontend (Interface do usuário)
+        - label: Backend (API/Servidor)
+        - label: Database (Banco de dados)
+        - label: Authentication (Autenticação)
+        - label: Performance (Desempenho)
+        - label: Security (Segurança)
+        - label: Documentation (Documentação)
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: ℹ️ Contexto Adicional
+      description: Screenshots, mockups, referências, links, etc.
+      placeholder: Adicione aqui qualquer material de apoio...
